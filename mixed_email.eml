@@ -1,0 +1,39 @@
+MIME-Version: 1.0
+Date: Wed, 5 Nov 2025 15:13:38 +0700
+Message-ID: <CAA8U_tVKc6xWffWcFAt+aesYcesu1hi7ofNMnqG+RZvMSwamsA@mail.gmail.com>
+Subject: Test - Mixed Files
+From: SARACH ISLAM <sarach.isl@student.mahidol.edu>
+To: SARACH ISLAM <sarach.isl@student.mahidol.edu>
+Content-Type: multipart/mixed; boundary="0000000000004f05560642d486ad"
+
+--0000000000004f05560642d486ad
+Content-Type: multipart/alternative; boundary="0000000000004f05540642d486ab"
+
+--0000000000004f05540642d486ab
+Content-Type: text/plain; charset="UTF-8"
+
+
+
+--0000000000004f05540642d486ab
+Content-Type: text/html; charset="UTF-8"
+
+<div dir="ltr"><br></div>
+
+--0000000000004f05540642d486ab--
+--0000000000004f05560642d486ad
+Content-Type: text/plain; charset="US-ASCII"; name="safe.txt"
+Content-Disposition: attachment; filename="safe.txt"
+Content-Transfer-Encoding: base64
+X-Attachment-Id: f_mhlq0bs60
+Content-ID: <f_mhlq0bs60>
+
+VGhpcyBpcyBhIHNhZmUgZmlsZS4=
+--0000000000004f05560642d486ad
+Content-Type: text/plain; charset="US-ASCII"; name="my_fake_virus.txt"
+Content-Disposition: attachment; filename="my_fake_virus.txt"
+Content-Transfer-Encoding: base64
+X-Attachment-Id: f_mhlq0nyl1
+Content-ID: <f_mhlq0nyl1>
+
+VGhpcyBpcyBteSB0ZXN0IG1hbHdhcmUgc2lnbmF0dXJlLg==
+--0000000000004f05560642d486ad--

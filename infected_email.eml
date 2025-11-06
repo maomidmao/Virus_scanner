@@ -1,0 +1,31 @@
+MIME-Version: 1.0
+Date: Wed, 5 Nov 2025 15:11:45 +0700
+Message-ID: <CAA8U_tV8v_iF4TWLnQSbiAv5EwdqMiNMds9LuFZK0=cst59ZsA@mail.gmail.com>
+Subject: Test - Infected File
+From: SARACH ISLAM <sarach.isl@student.mahidol.edu>
+To: SARACH ISLAM <sarach.isl@student.mahidol.edu>
+Content-Type: multipart/mixed; boundary="000000000000a12fe20642d47f85"
+
+--000000000000a12fe20642d47f85
+Content-Type: multipart/alternative; boundary="000000000000a12fe10642d47f83"
+
+--000000000000a12fe10642d47f83
+Content-Type: text/plain; charset="UTF-8"
+
+
+
+--000000000000a12fe10642d47f83
+Content-Type: text/html; charset="UTF-8"
+
+<div dir="ltr"><br></div>
+
+--000000000000a12fe10642d47f83--
+--000000000000a12fe20642d47f85
+Content-Type: text/plain; charset="US-ASCII"; name="my_fake_virus.txt"
+Content-Disposition: attachment; filename="my_fake_virus.txt"
+Content-Transfer-Encoding: base64
+X-Attachment-Id: f_mhlpyiek0
+Content-ID: <f_mhlpyiek0>
+
+VGhpcyBpcyBteSB0ZXN0IG1hbHdhcmUgc2lnbmF0dXJlLg==
+--000000000000a12fe20642d47f85--
